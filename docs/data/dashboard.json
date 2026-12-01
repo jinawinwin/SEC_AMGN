@@ -5,8 +5,8 @@
   "cik": "0000318154",
   "currency": "USD",
   "fiscal_year_end_month": 12,
-  "generated_on": "2026-11-01",
-  "latest_filing_date": "2026-08-05",
+  "generated_on": "2026-12-01",
+  "latest_filing_date": "2026-11-04",
   "source": "SEC EDGAR XBRL companyfacts API (data.sec.gov)",
   "units": "USD millions (EPS in USD); ratios in %"
  },
@@ -7659,10 +7659,82 @@
     "capex_pct": false,
     "rev_yoy": false
    }
+  },
+  {
+   "period": "FY2026 Q3",
+   "fy": 2026,
+   "end": "2026-09-30",
+   "values": {
+    "revenue": 10365.0,
+    "cost_of_revenue": 2788.0,
+    "gross_profit": 7577.0,
+    "rd": 2111.0,
+    "sales_marketing": null,
+    "general_admin": null,
+    "sga": 1680.0,
+    "operating_income": 3710.0,
+    "net_income": 3864.0,
+    "eps_diluted": 7.08,
+    "da": 233.0,
+    "ocf": 4241.0,
+    "capex": 587.0,
+    "dividends": 1363.0,
+    "buybacks": null,
+    "cash_sti": 13190.0,
+    "total_assets": 96048.0,
+    "total_liabilities": null,
+    "equity": 14352.0,
+    "long_term_debt": 51609.0,
+    "fcf": 3654.0,
+    "gross_margin": 73.1,
+    "op_margin": 35.79,
+    "net_margin": 37.28,
+    "fcf_margin": 35.25,
+    "rd_pct": 20.37,
+    "capex_pct": 5.66,
+    "rev_yoy": 8.45
+   },
+   "derived": {
+    "revenue": false,
+    "cost_of_revenue": false,
+    "gross_profit": false,
+    "rd": false,
+    "sales_marketing": false,
+    "general_admin": false,
+    "sga": false,
+    "operating_income": false,
+    "net_income": false,
+    "eps_diluted": false,
+    "da": false,
+    "ocf": true,
+    "capex": true,
+    "dividends": true,
+    "buybacks": false,
+    "cash_sti": false,
+    "total_assets": false,
+    "total_liabilities": false,
+    "equity": false,
+    "long_term_debt": false,
+    "fcf": true,
+    "gross_margin": false,
+    "op_margin": false,
+    "net_margin": false,
+    "fcf_margin": false,
+    "rd_pct": false,
+    "capex_pct": false,
+    "rev_yoy": false
+   }
   }
  ],
  "peers": [],
  "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "report_date": "2026-09-30",
+   "accession": "0000318154-26-000155",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm"
+  },
   {
    "form": "10-Q",
    "filed": "2026-08-05",
@@ -7739,13 +7811,6 @@
    "report_date": "2023-12-31",
    "accession": "0000318154-24-000011",
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000011/amgn-20231231.htm"
-  },
-  {
-   "form": "10-Q",
-   "filed": "2023-10-31",
-   "report_date": "2023-09-30",
-   "accession": "0000318154-23-000064",
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000064/amgn-20230930.htm"
   }
  ]
 }

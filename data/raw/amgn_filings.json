@@ -1,6 +1,13 @@
 [
  {
   "form": "10-Q",
+  "filed": "2026-11-04",
+  "report_date": "2026-09-30",
+  "accession": "0000318154-26-000155",
+  "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm"
+ },
+ {
+  "form": "10-Q",
   "filed": "2026-08-05",
   "report_date": "2026-06-30",
   "accession": "0000318154-26-000126",
@@ -75,12 +82,5 @@
   "report_date": "2023-12-31",
   "accession": "0000318154-24-000011",
   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000011/amgn-20231231.htm"
- },
- {
-  "form": "10-Q",
-  "filed": "2023-10-31",
-  "report_date": "2023-09-30",
-  "accession": "0000318154-23-000064",
-  "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000064/amgn-20230930.htm"
  }
 ]
